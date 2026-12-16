@@ -1,0 +1,22 @@
+{
+  "name": "crabtrack-pi-server",
+  "version": "2.1.0",
+  "description": "Raspberry Pi backend for CrabTrack: SQLite database + HTTP API + optional MQTT bridge for ESP32 nodes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mqtt": "^5.10.1",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
